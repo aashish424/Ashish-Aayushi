@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Together Forever</title>
+    <meta name="description" content="You are cordially invited to celebrate the union of two souls in love. Join us on our special day.">
+    <meta name="keywords" content="wedding, invitation, celebration, love">
+    <meta name="author" content="Wedding Couple">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Wedding Invitation | You're Invited!">
+    <meta property="og:description" content="Together with their families, we invite you to celebrate our wedding. Open to view the beautiful invitation.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/og-preview.jpg">
+    <meta property="og:url" content="">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wedding Invitation | You're Invited!">
+    <meta name="twitter:description" content="Together with their families, we invite you to celebrate our wedding.">
+    <meta name="twitter:image" content="assets/images/og-preview.jpg">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Floating Petals Container -->
+    <div class="petals-container" id="petalsContainer" aria-hidden="true"></div>
+
+    <!-- Music Player -->
+    <button class="music-player" id="musicPlayer" aria-label="Toggle background music" title="Play/Pause Music">
+        <span class="music-icon" id="musicIcon">♪</span>
+    </button>
+    <audio id="bgMusic" loop preload="none">
+        <source src="" type="audio/mpeg">
+    </audio>
+
+    <!-- ====== OPENING SCREEN ====== -->
+    <section class="opening-screen" id="openingScreen" aria-label="Wedding Invitation Cover">
+        <div class="opening-overlay"></div>
+        <div class="opening-ornament opening-ornament--top" aria-hidden="true"></div>
+        <div class="opening-content">
+            <p class="opening-subtitle">The Wedding Of</p>
+            <h1 class="opening-names">
+                <span id="openingBride" class="opening-name"></span>
+                <span class="opening-ampersand">&</span>
+                <span id="openingGroom" class="opening-name"></span>
+            </h1>
+            <p class="opening-tagline">Together With Their Families<br>Invite You To Celebrate Their Wedding</p>
+            <p class="opening-date" id="openingDate"></p>
+            <p class="opening-venue" id="openingVenue"></p>
+            <button class="btn-open-invitation" id="btnOpenInvitation" aria-label="Open the wedding invitation">
+                <span>Open Invitation</span>
+            </button>
+        </div>
+        <div class="opening-ornament opening-ornament--bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- ====== MAIN INVITATION ====== -->
+    <main class="invitation-main" id="invitationMain" aria-hidden="true">
+
+        <!-- Navigation -->
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#couple">Couple</a></li>
+                <li><a href="#story">Story</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#rsvp">RSVP</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-label="Wedding hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <p class="hero-subtitle">We Are Getting Married</p>
+                <h1 class="hero-names">
+                    <span id="heroBride"></span> <span class="hero-heart">❤</span> <span id="heroGroom"></span>
+                </h1>
+                <p class="hero-date" id="heroDate"></p>
+                <div class="hero-divider" aria-hidden="true"></div>
+                <p class="hero-quote" id="heroQuote"></p>
+            </div>
+        </section>
+
+        <!-- Countdown Timer -->
+        <section class="countdown" id="countdown" aria-label="Wedding countdown">
+            <div class="container">
+                <h2 class="section-title reveal">Counting Down To Our Day</h2>
+                <div class="countdown-grid reveal">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countDays">00</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countHours">00</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countMinutes">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countSeconds">00</span>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Couple Introduction -->
+        <section class="couple" id="couple" aria-label="About the couple">
+            <div class="container">
+                <h2 class="section-title reveal">The Happy Couple</h2>
+                <div class="couple-grid">
+                    <div class="couple-card reveal">
+                        <div class="couple-img-wrapper">
+                            <img id="bridePhoto" src="" alt="Bride" loading="lazy" class="couple-img">
+                        </div>
+                        <h3 class="couple-name" id="brideFullName"></h3>
+                        <p class="couple-desc" id="brideBio"></p>
+                        <p class="couple-parents" id="brideParents"></p>
+                    </div>
+                    <div class="couple-heart reveal" aria-hidden="true">
+                        <span>❤</span>
+                    </div>
+                    <div class="couple-card reveal">
+                        <div class="couple-img-wrapper">
+                            <img id="groomPhoto" src="" alt="Groom" loading="lazy" class="couple-img">
+                        </div>
+                        <h3 class="couple-name" id="groomFullName"></h3>
+                        <p class="couple-desc" id="groomBio"></p>
+                        <p class="couple-parents" id="groomParents"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Story Timeline -->
+        <section class="story" id="story" aria-label="Our love story">
+            <div class="container">
+                <h2 class="section-title reveal">Our Love Story</h2>
+                <div class="timeline" id="timeline"></div>
+            </div>
+        </section>
+
+        <!-- Wedding Events -->
+        <section class="events" id="events" aria-label="Wedding events">
+            <div class="container">
+                <h2 class="section-title reveal">Wedding Celebrations</h2>
+                <div class="events-grid" id="eventsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Venue -->
+        <section class="venue" id="venue" aria-label="Venue information">
+            <div class="container">
+                <h2 class="section-title reveal">Venue</h2>
+                <div class="venue-content reveal">
+                    <div class="venue-icon" aria-hidden="true">📍</div>
+                    <h3 class="venue-name" id="venueName"></h3>
+                    <p class="venue-address" id="venueAddress"></p>
+                    <div class="venue-actions">
+                        <a class="btn btn-primary" id="venueMapBtn" href="" target="_blank" rel="noopener noreferrer" aria-label="Navigate to venue on Google Maps">
+                            Navigate To Venue
+                        </a>
+                        <button class="btn btn-secondary" id="copyAddressBtn" aria-label="Copy venue address to clipboard">
+                            Copy Address
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Family Section -->
+        <section class="family" id="family" aria-label="Our families">
+            <div class="container">
+                <h2 class="section-title reveal">Our Families</h2>
+                <div class="family-grid" id="familyGrid"></div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="gallery" id="gallery" aria-label="Photo gallery">
+            <div class="container">
+                <h2 class="section-title reveal">Our Moments</h2>
+                <div class="gallery-grid" id="galleryGrid"></div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer" aria-hidden="true">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+            <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+            <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+            <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery image">
+            <div class="lightbox-counter" id="lightboxCounter"></div>
+        </div>
+
+        <!-- RSVP -->
+        <section class="rsvp" id="rsvp" aria-label="RSVP">
+            <div class="container">
+                <h2 class="section-title reveal">RSVP</h2>
+                <div class="rsvp-content reveal">
+                    <p class="rsvp-text">Kindly let us know if you can make it to our celebration. Your presence means the world to us.</p>
+                    <a class="btn btn-primary btn-lg" id="rsvpBtn" href="" target="_blank" rel="noopener noreferrer">
+                        Confirm Your Attendance
+                    </a>
+                    <p class="rsvp-note">You will be redirected to a short form</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calendar Download -->
+        <section class="calendar-section" id="calendarSection" aria-label="Save the date">
+            <div class="container">
+                <div class="calendar-content reveal">
+                    <h3>Save The Date</h3>
+                    <p>Add our wedding to your calendar so you don't miss it!</p>
+                    <button class="btn btn-primary" id="downloadCalendar" aria-label="Download calendar event">
+                        📅 Add To Calendar
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact" aria-label="Contact information">
+            <div class="container">
+                <h2 class="section-title reveal">Get In Touch</h2>
+                <div class="contact-grid reveal">
+                    <div class="contact-card">
+                        <h3 id="contactBrideName"></h3>
+                        <div class="contact-actions">
+                            <a class="btn btn-contact" id="callBride" href="" aria-label="Call bride">
+                                📞 Call
+                            </a>
+                            <a class="btn btn-contact btn-whatsapp" id="whatsappBride" href="" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp bride">
+                                💬 WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <h3 id="contactGroomName"></h3>
+                        <div class="contact-actions">
+                            <a class="btn btn-contact" id="callGroom" href="" aria-label="Call groom">
+                                📞 Call
+                            </a>
+                            <a class="btn btn-contact btn-whatsapp" id="whatsappGroom" href="" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp groom">
+                                💬 WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" aria-label="Footer">
+            <div class="container">
+                <div class="footer-ornament" aria-hidden="true"></div>
+                <p class="footer-names" id="footerNames"></p>
+                <p class="footer-date" id="footerDate"></p>
+                <p class="footer-message">Made with ❤️ for our special day</p>
+            </div>
+        </footer>
+
+        <!-- Back to Top -->
+        <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+            ↑
+        </button>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
