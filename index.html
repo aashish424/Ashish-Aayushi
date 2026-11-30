@@ -29,7 +29,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=4">
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
@@ -80,11 +80,10 @@
             </button>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#hero">Home</a></li>
-                <li><a href="#couple">Couple</a></li>
-                <li><a href="#story">Story</a></li>
+                <li><a href="#invitation">Invitation</a></li>
                 <li><a href="#events">Events</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#rsvp">RSVP</a></li>
+                <li><a href="#venue">Venue</a></li>
+                <li><a href="#family">Family</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -128,39 +127,31 @@
             </div>
         </section>
 
-        <!-- Couple Introduction -->
-        <section class="couple" id="couple" aria-label="About the couple">
+        <!-- Traditional Invitation -->
+        <section class="nimantran" id="invitation" aria-label="Wedding invitation">
             <div class="container">
-                <h2 class="section-title reveal">The Happy Couple</h2>
-                <div class="couple-grid">
-                    <div class="couple-card reveal">
-                        <div class="couple-img-wrapper">
-                            <img id="bridePhoto" src="" alt="Bride" loading="lazy" class="couple-img">
-                        </div>
-                        <h3 class="couple-name" id="brideFullName"></h3>
-                        <p class="couple-desc" id="brideBio"></p>
-                        <p class="couple-parents" id="brideParents"></p>
-                    </div>
-                    <div class="couple-heart reveal" aria-hidden="true">
-                        <span>❤</span>
-                    </div>
-                    <div class="couple-card reveal">
-                        <div class="couple-img-wrapper">
-                            <img id="groomPhoto" src="" alt="Groom" loading="lazy" class="couple-img">
-                        </div>
-                        <h3 class="couple-name" id="groomFullName"></h3>
-                        <p class="couple-desc" id="groomBio"></p>
-                        <p class="couple-parents" id="groomParents"></p>
-                    </div>
-                </div>
-            </div>
-        </section>
+                <div class="nimantran-card reveal">
+                    <p class="nimantran-ganesh">~~ Shri Ganeshaya Namah ~~</p>
+                    <p class="nimantran-shloka"><em>Vighna haran mangal karan Gauri putra Ganesh,<br>Pratham nimantran aapko Brahma, Vishnu, Mahesh.</em></p>
+                    <p class="nimantran-intro">With the blessings of the Almighty, we cordially invite you to the wedding of</p>
 
-        <!-- Love Story Timeline -->
-        <section class="story" id="story" aria-label="Our love story">
-            <div class="container">
-                <h2 class="section-title reveal">Our Love Story</h2>
-                <div class="timeline" id="timeline"></div>
+                    <div class="nimantran-couple">
+                        <div class="nimantran-person">
+                            <h3>Chi. Ashish Mishra</h3>
+                            <p>Son of Smt. Radha Mishra &amp; Shri Vijayshankar Mishra</p>
+                            <p>Bolton 2203, Vihang Valmont, Bhayander Pada, Ghodbunder Road, Thane (W)</p>
+                        </div>
+                        <div class="nimantran-sang" aria-hidden="true">&amp;</div>
+                        <div class="nimantran-person">
+                            <h3>Aayu. Aayushi Tiwari</h3>
+                            <p>Daughter of Smt. Savitri Tiwari &amp; Shri Rajesh Tiwari</p>
+                            <p>Marol, Andheri (E)</p>
+                        </div>
+                    </div>
+
+                    <p class="nimantran-intro">Please join us and bless the couple.</p>
+                    <p class="nimantran-highlight">Your presence and blessings are the greatest gift for us.</p>
+                </div>
             </div>
         </section>
 
@@ -197,37 +188,6 @@
             <div class="container">
                 <h2 class="section-title reveal">Our Families</h2>
                 <div class="family-grid" id="familyGrid"></div>
-            </div>
-        </section>
-
-        <!-- Photo Gallery -->
-        <section class="gallery" id="gallery" aria-label="Photo gallery">
-            <div class="container">
-                <h2 class="section-title reveal">Our Moments</h2>
-                <div class="gallery-grid" id="galleryGrid"></div>
-            </div>
-        </section>
-
-        <!-- Lightbox -->
-        <div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer" aria-hidden="true">
-            <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
-            <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
-            <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
-            <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery image">
-            <div class="lightbox-counter" id="lightboxCounter"></div>
-        </div>
-
-        <!-- RSVP -->
-        <section class="rsvp" id="rsvp" aria-label="RSVP">
-            <div class="container">
-                <h2 class="section-title reveal">RSVP</h2>
-                <div class="rsvp-content reveal">
-                    <p class="rsvp-text">Kindly let us know if you can make it to our celebration. Your presence means the world to us.</p>
-                    <a class="btn btn-primary btn-lg" id="rsvpBtn" href="" target="_blank" rel="noopener noreferrer">
-                        Confirm Your Attendance
-                    </a>
-                    <p class="rsvp-note">You will be redirected to a short form</p>
-                </div>
             </div>
         </section>
 
@@ -291,6 +251,6 @@
         </button>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=3"></script>
 </body>
 </html>

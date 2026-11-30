@@ -9,29 +9,20 @@
 const WEDDING_CONFIG = {
     // Couple Names
     groomName: "Ashish",
-    brideName: "Ayushi",
-    groomFullName: "Ashish Vijay Mishra",
-    brideFullName: "Aayushi Rajesh Tiwari",
+    brideName: "Aayushi",
+    groomFullName: "Chi. Ashish Mishra",
+    brideFullName: "Aayu. Aayushi Tiwari",
 
-    // Couple Bios
-    groomBio: "A passionate software engineer who believes in love at first sight.",
-    brideBio: "A creative designer with a heart full of dreams and kindness.",
+    // Hero message (from the invitation card)
+    heroMessage: "Your presence and blessings are the greatest gift for us.",
 
-    // Couple Photos (replace with actual photo URLs or local paths)
-    groomPhoto: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
-    bridePhoto: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=face",
-
-    // Parents
-    groomParents: "Son of Mr. Vijay Mishra & Mrs. Radha Mishra",
-    brideParents: "Daughter of Mr. Rajesh Tiwari & Mrs. Savitri Tiwari",
-
-    // Wedding Date & Time (ISO format: YYYY-MM-DDTHH:MM:SS)
-    weddingDate: "2026-12-09T20:00:00",
-    weddingDateDisplay: "09th December 2026",
+    // Wedding Date & Time (ISO format: YYYY-MM-DDTHH:MM:SS) - Dwarpooja, Wednesday 09 Dec 2026
+    weddingDate: "2026-12-09T18:30:00",
+    weddingDateDisplay: "Wednesday, 09th December 2026",
 
     // Venue
     venue: "Kalasam Lawns",
-    venueAddress: "Ghodbunder Rd, near Jagnath Mahadev Temple, Gaimukh Gaon, Thane West, Thane, Maharashtra 400615, India",
+    venueAddress: "Ghodbunder Road, near Jagannath Mahadev Mandir, Gaimukh Gaon, Thane (W), Maharashtra - 400 615",
     mapLink: "https://www.google.co.in/maps/place/Kalasam+Lawns+%7C+Best+Wedding+Venue+in+Thane/@19.2848855,72.9388065,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7bb0260464ca1:0x5417370f1ead72fb!8m2!3d19.2848855!4d72.9413814!16s%2Fg%2F11stqryc87?entry=ttu&g_ep=EgoyMDI2MDgxMC4wIKXMDSoASAFQAw%3D%3D",
 
     // Contact - Groom
@@ -45,110 +36,39 @@ const WEDDING_CONFIG = {
     // Music (path to audio file in assets/music/)
     musicFile: "assets/music/wedding-music.mp3",
 
-    // RSVP Google Form URL
-    rsvpFormUrl: "https://forms.google.com/your-form-id",
-
-    // Gallery Images (replace with actual image URLs or local paths)
-    galleryImages: [
-        "https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&h=600&fit=crop"
-    ],
-
-    // Love Story Timeline
-    loveStory: [
-        {
-            date: "January 2020",
-            title: "First Meeting",
-            description: "We met at a friend's birthday party. It was a magical evening that changed our lives forever."
-        },
-        {
-            date: "March 2020",
-            title: "First Date",
-            description: "Our first official date was at a cozy café. Hours felt like minutes as we lost ourselves in conversation."
-        },
-        {
-            date: "December 2021",
-            title: "The Trip That Changed Everything",
-            description: "A spontaneous trip to the mountains where we realized we couldn't imagine life without each other."
-        },
-        {
-            date: "June 2023",
-            title: "The Proposal",
-            description: "Under a canopy of stars, he got down on one knee and asked the question that started this beautiful journey."
-        },
-        {
-            date: "February 2025",
-            title: "Our Forever Begins",
-            description: "The day we become one — surrounded by family, friends, and endless love."
-        }
-    ],
-
     // Wedding Events
     events: [
         {
             name: "Engagement",
-            icon: "💍",
-            date: "07th February 2025",
+            icon: "\u{1F48D}",
+            date: "Monday, 07th December 2026",
             time: "7:00 PM onwards",
-            venue: "Murlidhar Banquet, Thane"
+            venue: "Murlidhar Banquets, Owala, Thane"
         },
         {
-            name: "Mehendi",
-            icon: "🌿",
-            date: "11th February 2025",
-            time: "4:00 PM onwards",
-            venue: "Singh Villa, Jaipur"
+            name: "Jaimala & Reception",
+            icon: "\u{1F490}",
+            date: "Wednesday, 09th December 2026",
+            time: "7:30 PM onwards",
+            venue: "Kalasam Lawns, Ghodbunder Road, Thane (W)"
         },
         {
-            name: "Haldi",
-            icon: "🌼",
-            date: "12th February 2025",
-            time: "10:00 AM onwards",
-            venue: "Sharma Residence, Jaipur"
-        },
-        {
-            name: "Sangeet",
-            icon: "🎶",
-            date: "13th February 2025",
-            time: "7:00 PM onwards",
-            venue: "The Grand Palace Banquet Hall"
-        },
-        {
-            name: "Wedding",
-            icon: "💒",
-            date: "14th February 2025",
-            time: "10:00 AM onwards",
-            venue: "The Grand Palace Banquet Hall"
-        },
-        {
-            name: "Reception",
-            icon: "🥂",
-            date: "14th February 2025",
-            time: "7:00 PM onwards",
-            venue: "The Grand Palace Banquet Hall"
+            name: "Wedding (Overnight)",
+            icon: "\u{1F525}",
+            date: "Wednesday, 09th December 2026 \u00B7 Margashirsha Shukla Pratipada",
+            time: "Dwarpooja from 6:30 PM \u00B7 Vidai on Thursday, 10th December",
+            venue: "Kalasam Lawns, Ghodbunder Road, Thane (W)"
         }
     ],
 
     // Family Members
     family: [
-        { name: "Mr. Vijay Mishra", relation: "Father of Groom", side: "Groom's Family" },
-        { name: "Mrs. Sunita Sharma", relation: "Mother of Groom", side: "Groom's Family" },
-        { name: "Mr. Vikram Singh", relation: "Father of Bride", side: "Bride's Family" },
-        { name: "Mrs. Meera Singh", relation: "Mother of Bride", side: "Bride's Family" }
-    ],
-
-    // Wedding Quotes (one will be randomly displayed)
-    quotes: [
-        "Two souls with but a single thought, two hearts that beat as one.",
-        "In all the world, there is no heart for me like yours.",
-        "Whatever our souls are made of, his and mine are the same.",
-        "I have found the one whom my soul loves.",
-        "Love is composed of a single soul inhabiting two bodies.",
-        "Grow old along with me, the best is yet to be."
+        { name: "Param Pujya Dandi Swami Shri Ramnarayan (Ramlakhan Mishra) Ji Maharaj", relation: "Divine Blessings", side: "Paavan Aashirwad" },
+        { name: "Shri Kripashankar Mishra, Shri Prabhashankar Mishra, Shri Bhupendra Mishra, Shri Ranjan Mishra, Shri Pradip Mishra & the entire Mishra family", relation: "Awaiting your warm presence", side: "Swagatakankshi" },
+        { name: "Rahul, Manendra, Rohit, Shivam, Siddharth, Satyam, Ved, Ansh", relation: "Eager to see you", side: "Darshanabhilashi" },
+        { name: "Shubhi, Yashi, Prithu, Atharv, Rivansh", relation: "\"Haldi hai, chandan hai, rishton ka bandhan hai, mere chacha ki shaadi mein aapka abhinandan hai...\"", side: "With Love" },
+        { name: "Shri Ravishankar Mishra", relation: "With humble regards", side: "Vineet" },
+        { name: "Shri Vijayshankar Mishra", relation: "Mob. 9321739465 / 9867752487", side: "Invitation From" }
     ]
 };
 
@@ -175,19 +95,10 @@ const WEDDING_CONFIG = {
         musicIcon: document.getElementById('musicIcon'),
         bgMusic: document.getElementById('bgMusic'),
         petalsContainer: document.getElementById('petalsContainer'),
-        lightbox: document.getElementById('lightbox'),
-        lightboxImg: document.getElementById('lightboxImg'),
-        lightboxClose: document.getElementById('lightboxClose'),
-        lightboxPrev: document.getElementById('lightboxPrev'),
-        lightboxNext: document.getElementById('lightboxNext'),
-        lightboxCounter: document.getElementById('lightboxCounter'),
-        galleryGrid: document.getElementById('galleryGrid'),
         eventsGrid: document.getElementById('eventsGrid'),
-        timeline: document.getElementById('timeline'),
         familyGrid: document.getElementById('familyGrid')
     };
 
-    let currentLightboxIndex = 0;
     let isMusicPlaying = false;
 
     // ====== INITIALIZATION ======
@@ -196,8 +107,6 @@ const WEDDING_CONFIG = {
         setupOpeningScreen();
         setupNavigation();
         setupCountdown();
-        setupGallery();
-        setupLightbox();
         setupMusic();
         setupScrollEffects();
         setupBackToTop();
@@ -221,27 +130,12 @@ const WEDDING_CONFIG = {
         setText('heroGroom', cfg.groomName);
         setText('heroDate', cfg.weddingDateDisplay);
 
-        // Quote
-        const randomQuote = cfg.quotes[Math.floor(Math.random() * cfg.quotes.length)];
-        setText('heroQuote', `"${randomQuote}"`);
-
-        // Couple
-        setImage('bridePhoto', cfg.bridePhoto, `Photo of ${cfg.brideFullName}`);
-        setImage('groomPhoto', cfg.groomPhoto, `Photo of ${cfg.groomFullName}`);
-        setText('brideFullName', cfg.brideFullName);
-        setText('groomFullName', cfg.groomFullName);
-        setText('brideBio', cfg.brideBio);
-        setText('groomBio', cfg.groomBio);
-        setText('brideParents', cfg.brideParents);
-        setText('groomParents', cfg.groomParents);
+        setText('heroQuote', cfg.heroMessage);
 
         // Venue
         setText('venueName', cfg.venue);
         setText('venueAddress', cfg.venueAddress);
         setAttr('venueMapBtn', 'href', cfg.mapLink);
-
-        // RSVP
-        setAttr('rsvpBtn', 'href', cfg.rsvpFormUrl);
 
         // Contact
         setText('contactBrideName', cfg.brideFullName);
@@ -261,10 +155,8 @@ const WEDDING_CONFIG = {
         DOM.bgMusic.load();
 
         // Build dynamic sections
-        buildTimeline(cfg.loveStory);
         buildEvents(cfg.events);
         buildFamily(cfg.family);
-        buildGallery(cfg.galleryImages);
     }
 
     function setText(id, text) {
@@ -275,26 +167,6 @@ const WEDDING_CONFIG = {
     function setAttr(id, attr, value) {
         const el = document.getElementById(id);
         if (el) el.setAttribute(attr, value);
-    }
-
-    function setImage(id, src, alt) {
-        const el = document.getElementById(id);
-        if (el) {
-            el.src = src;
-            el.alt = alt;
-        }
-    }
-
-    // ====== BUILD TIMELINE ======
-    function buildTimeline(stories) {
-        if (!DOM.timeline || !stories.length) return;
-        DOM.timeline.innerHTML = stories.map(story => `
-            <div class="timeline-item reveal">
-                <p class="timeline-date">${escapeHtml(story.date)}</p>
-                <h3 class="timeline-title">${escapeHtml(story.title)}</h3>
-                <p class="timeline-text">${escapeHtml(story.description)}</p>
-            </div>
-        `).join('');
     }
 
     // ====== BUILD EVENTS ======
@@ -319,16 +191,6 @@ const WEDDING_CONFIG = {
                 <p class="family-side">${escapeHtml(member.side)}</p>
                 <h3 class="family-name">${escapeHtml(member.name)}</h3>
                 <p class="family-relation">${escapeHtml(member.relation)}</p>
-            </div>
-        `).join('');
-    }
-
-    // ====== BUILD GALLERY ======
-    function buildGallery(images) {
-        if (!DOM.galleryGrid || !images.length) return;
-        DOM.galleryGrid.innerHTML = images.map((src, index) => `
-            <div class="gallery-item reveal" data-index="${index}" role="button" tabindex="0" aria-label="View photo ${index + 1}">
-                <img src="${escapeHtml(src)}" alt="Wedding photo ${index + 1}" loading="lazy">
             </div>
         `).join('');
     }
@@ -393,82 +255,6 @@ const WEDDING_CONFIG = {
 
         updateCountdown();
         setInterval(updateCountdown, 1000);
-    }
-
-    // ====== GALLERY & LIGHTBOX ======
-    function setupGallery() {
-        DOM.galleryGrid.addEventListener('click', function (e) {
-            const item = e.target.closest('.gallery-item');
-            if (item) openLightbox(parseInt(item.dataset.index, 10));
-        });
-
-        DOM.galleryGrid.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-                const item = e.target.closest('.gallery-item');
-                if (item) {
-                    e.preventDefault();
-                    openLightbox(parseInt(item.dataset.index, 10));
-                }
-            }
-        });
-    }
-
-    function setupLightbox() {
-        DOM.lightboxClose.addEventListener('click', closeLightbox);
-        DOM.lightboxPrev.addEventListener('click', function () { navigateLightbox(-1); });
-        DOM.lightboxNext.addEventListener('click', function () { navigateLightbox(1); });
-
-        DOM.lightbox.addEventListener('click', function (e) {
-            if (e.target === DOM.lightbox) closeLightbox();
-        });
-
-        document.addEventListener('keydown', function (e) {
-            if (!DOM.lightbox.classList.contains('active')) return;
-            if (e.key === 'Escape') closeLightbox();
-            if (e.key === 'ArrowLeft') navigateLightbox(-1);
-            if (e.key === 'ArrowRight') navigateLightbox(1);
-        });
-
-        // Touch swipe support
-        let touchStartX = 0;
-        DOM.lightbox.addEventListener('touchstart', function (e) {
-            touchStartX = e.changedTouches[0].screenX;
-        }, { passive: true });
-
-        DOM.lightbox.addEventListener('touchend', function (e) {
-            const touchEndX = e.changedTouches[0].screenX;
-            const diff = touchStartX - touchEndX;
-            if (Math.abs(diff) > 50) {
-                navigateLightbox(diff > 0 ? 1 : -1);
-            }
-        }, { passive: true });
-    }
-
-    function openLightbox(index) {
-        currentLightboxIndex = index;
-        updateLightboxImage();
-        DOM.lightbox.classList.add('active');
-        DOM.lightbox.setAttribute('aria-hidden', 'false');
-        document.body.classList.add('no-scroll');
-    }
-
-    function closeLightbox() {
-        DOM.lightbox.classList.remove('active');
-        DOM.lightbox.setAttribute('aria-hidden', 'true');
-        document.body.classList.remove('no-scroll');
-    }
-
-    function navigateLightbox(direction) {
-        const images = WEDDING_CONFIG.galleryImages;
-        currentLightboxIndex = (currentLightboxIndex + direction + images.length) % images.length;
-        updateLightboxImage();
-    }
-
-    function updateLightboxImage() {
-        const images = WEDDING_CONFIG.galleryImages;
-        DOM.lightboxImg.src = images[currentLightboxIndex];
-        DOM.lightboxImg.alt = `Wedding photo ${currentLightboxIndex + 1} of ${images.length}`;
-        DOM.lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${images.length}`;
     }
 
     // ====== MUSIC ======
